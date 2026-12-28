@@ -1,2 +1,2 @@
 # chris.codes
-C ,C++, Java , Python, DSA
+C, C++, Java, Python,DSA
